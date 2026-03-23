@@ -1,0 +1,13 @@
+{
+  "name": "image-background-remover",
+  "version": "1.0.0",
+  "description": "一个简单的图片背景移除工具",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["image", "background", "remover"],
+  "author": "",
+  "license": "MIT"
+}
